@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi, I'm Bhaskar Chaudhary  
 
-<!--
-**BhaskarChaudhary2002/BhaskarChaudhary2002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student @ The Oxford College of Engineering (2023–2025)  
+💻 Passionate about **Java** & **MERN Stack (MongoDB, Express, React, Node.js)**  
+🚀 Projects: [WanderLust](https://github.com/AdarshVerma1968/WanderLust), [Agent Distributer](https://github.com/AdarshVerma1968/mern-agent-distributor.git), [Weather App](https://github.com/AdarshVerma1968/weather-app-react) 
+📊 Exploring **Data Analytics** with Python (Pandas, Matplotlib, Seaborn, Power BI)  
+🌐 GitHub: [BhaskarChaudhary2002](https://github.com/BhaskarChaudhary2002)  
+📫 Reach me: **bhaskarchaudhary02@gmail.com**  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Tech Stack  
+- **Languages:** Java, Python, JavaScript  
+- **Frameworks & Libraries:** Spring Boot, React.js, Node.js, Express.js, Bootstrap  
+- **Databases:** MySQL, MongoDB  
+- **Tools:** Git, GitHub, Power BI  
+
+---
+
+⭐️ From [BhaskarChaudhary2002](https://github.com/BhaskarChaudhary2002)  
